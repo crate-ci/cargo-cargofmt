@@ -144,7 +144,7 @@ default = []
 [dependencies]
 anstream = "1.0.0"
 cargo-util = "0.2.20"
-cargo_metadata = "0.19.2"
+cargo_metadata = "0.23.0"
 clap = { version = "4.6.6", features = ["derive"] }
 clap-cargo = "0.15.2"
 serde = { version = "1.0.229", features = ["derive"] }
